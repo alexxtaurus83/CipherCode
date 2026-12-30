@@ -316,7 +316,7 @@ def main() -> None:
 
     previews.render(ROOT / "documentation", FONTS / "ttf", DONOR)
 
-    texts = [ROOT / name for name in ("OFL.txt", "FONTLOG.txt", "AUTHORS.txt", "README.md")]
+    texts = [ROOT / name for name in ("OFL.txt", "FONTLOG.txt", "AUTHORS.txt", "README.md", "README.ru.md")]
     images = list((ROOT / "documentation").glob("*.png"))
     pack(f"CipherCode-{VERSION}-fontlibrary.zip", texts + list((FONTS / "ttf").iterdir()))
     pack(f"CipherCode-{VERSION}.zip", texts + images + [ROOT / "documentation" / "specimen.html"]

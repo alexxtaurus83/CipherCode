@@ -1,7 +1,4 @@
 Copyright 2026 The CipherCode Project Authors (https://github.com/alexxtaurus83/CipherCode)
-
-The readable letters of CipherCode Terminal and CipherCode Terminal Cyrillic
-come from JetBrains Mono:
 Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.

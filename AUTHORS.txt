@@ -1,0 +1,7 @@
+The CipherCode Project Authors
+
+Evial Games (https://evialdev.itch.io)
+    the idea, the cipher signs, the Starburst letters and the generator
+
+The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+    the readable letters of the Terminal styles

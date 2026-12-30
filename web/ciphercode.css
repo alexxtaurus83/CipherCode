@@ -1,0 +1,25 @@
+/* CipherCode, SIL Open Font License 1.1. Keep the fonts folder next to this one. */
+@font-face {
+  font-family: "CipherCode Starburst";
+  src: url("../fonts/woff2/CipherCodeStarburst-Regular.woff2") format("woff2"),
+       url("../fonts/woff/CipherCodeStarburst-Regular.woff") format("woff");
+  font-display: block;
+}
+@font-face {
+  font-family: "CipherCode Starburst Cyrillic";
+  src: url("../fonts/woff2/CipherCodeStarburstCyrillic-Regular.woff2") format("woff2"),
+       url("../fonts/woff/CipherCodeStarburstCyrillic-Regular.woff") format("woff");
+  font-display: block;
+}
+@font-face {
+  font-family: "CipherCode Terminal";
+  src: url("../fonts/woff2/CipherCodeTerminal-Regular.woff2") format("woff2"),
+       url("../fonts/woff/CipherCodeTerminal-Regular.woff") format("woff");
+  font-display: block;
+}
+@font-face {
+  font-family: "CipherCode Terminal Cyrillic";
+  src: url("../fonts/woff2/CipherCodeTerminalCyrillic-Regular.woff2") format("woff2"),
+       url("../fonts/woff/CipherCodeTerminalCyrillic-Regular.woff") format("woff");
+  font-display: block;
+}

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CipherCode: try the font</title>
+<link rel="stylesheet" href="../web/ciphercode.css">
+<style>
+  body { margin: 0 auto; max-width: 960px; padding: 32px 16px; background: #090e18; color: #96aac0; font: 16px/1.5 system-ui, sans-serif; }
+  h1 { color: #5cf2cf; font-size: 24px; }
+  label { display: block; margin: 16px 0 4px; }
+  input[type=text], select { width: 100%; box-sizing: border-box; padding: 10px; font: inherit; color: #e6eef6; background: #0f1827; border: 1px solid #22344a; }
+  input[type=range] { width: 100%; }
+  #out { margin-top: 24px; min-height: 160px; font-size: clamp(28px, 7vw, 64px); line-height: 1.2; color: #ffb85c; overflow-wrap: anywhere; white-space: pre-wrap; }
+  #out span { color: #5cf2cf; }
+</style>
+</head>
+<body>
+<h1>CipherCode</h1>
+<label for="text">Text (Latin or Russian)</label>
+<input id="text" type="text" value="Hello, world! Привет, мир!">
+<label for="font">Font</label>
+<select id="font">
+  <option>CipherCode Terminal Cyrillic</option>
+  <option>CipherCode Starburst Cyrillic</option>
+  <option>CipherCode Terminal</option>
+  <option>CipherCode Starburst</option>
+</select>
+<label for="count">Decoded characters</label>
+<input id="count" type="range" min="0" value="4">
+<div id="out"></div>
+<script src="../web/ciphercode.js"></script>
+<script>
+  const [text, font, count, out] = ["text", "font", "count", "out"].map((id) => document.getElementById(id));
+  function show() {
+    const chars = [...text.value];
+    count.max = chars.length;
+    const open = document.createElement("span");
+    open.textContent = decode(chars.slice(0, +count.value).join(""));
+    out.style.fontFamily = `"${font.value}", monospace`;
+    out.replaceChildren(open, chars.slice(+count.value).join(""));
+  }
+  for (const field of [text, font, count]) field.addEventListener("input", show);
+  show();
+</script>
+</body>
+</html>

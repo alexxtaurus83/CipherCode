@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+  <dict>
+    <key>ascender</key>
+    <integer>960</integer>
+    <key>capHeight</key>
+    <integer>730</integer>
+    <key>copyright</key>
+    <string>Copyright 2026 The CipherCode Project Authors (https://github.com/alexxtaurus83/CipherCode). Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)</string>
+    <key>descender</key>
+    <integer>-240</integer>
+    <key>familyName</key>
+    <string>CipherCode Terminal</string>
+    <key>openTypeNameDesigner</key>
+    <string>Evial Games</string>
+    <key>openTypeNameLicense</key>
+    <string>This Font Software is licensed under the SIL Open Font License, Version 1.1. This license is available with a FAQ at: https://openfontlicense.org</string>
+    <key>openTypeNameLicenseURL</key>
+    <string>https://openfontlicense.org</string>
+    <key>openTypeNameManufacturer</key>
+    <string>Evial Games</string>
+    <key>postscriptIsFixedPitch</key>
+    <true/>
+    <key>styleName</key>
+    <string>Regular</string>
+    <key>unitsPerEm</key>
+    <integer>1000</integer>
+    <key>versionMajor</key>
+    <integer>1</integer>
+    <key>versionMinor</key>
+    <integer>0</integer>
+    <key>xHeight</key>
+    <integer>550</integer>
+  </dict>
+</plist>

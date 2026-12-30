@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="open_002E" format="2">
+  <advance width="600"/>
+  <unicode hex="002E"/>
+  <unicode hex="E02E"/>
+  <outline>
+    <contour>
+      <point x="300" y="-10" type="qcurve" smooth="yes"/>
+      <point x="263" y="-10"/>
+      <point x="218" y="34"/>
+      <point x="218" y="69" type="qcurve" smooth="yes"/>
+      <point x="218" y="106"/>
+      <point x="263" y="152"/>
+      <point x="300" y="152" type="qcurve" smooth="yes"/>
+      <point x="337" y="152"/>
+      <point x="382" y="106"/>
+      <point x="382" y="69" type="qcurve" smooth="yes"/>
+      <point x="382" y="34"/>
+      <point x="337" y="-10"/>
+    </contour>
+  </outline>
+</glyph>

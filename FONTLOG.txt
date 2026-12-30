@@ -1,0 +1,30 @@
+FONTLOG for CipherCode
+======================
+
+Basic information
+-----------------
+CipherCode is a monospaced cipher font. Take a rectangle with both middle
+lines and both diagonals: this is the key. The sign of a letter is the key
+without the strokes of that letter.
+
+The normal code of a character shows its cipher sign. The readable character
+is in the Private Use Area, 0xE000 further. Punctuation is not encoded, except
++ - / < > [ \ ] ^ _ |
+
+Four fonts:
+  CipherCode Starburst           readable letters drawn with the same key
+  CipherCode Starburst Cyrillic  the same with the Russian alphabet
+  CipherCode Terminal            readable letters from JetBrains Mono
+  CipherCode Terminal Cyrillic   the same with the Russian alphabet
+
+The cipher signs are the same in all four.
+
+Changes
+-------
+29 December 2026, version 1.000
+  - First public release. The font was made for the game Merge Conflict.
+  - Readable letters in Terminal keep the curves of JetBrains Mono 2.304.
+
+Acknowledgements
+----------------
+See AUTHORS.txt.

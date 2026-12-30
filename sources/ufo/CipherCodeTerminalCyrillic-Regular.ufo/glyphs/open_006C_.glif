@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="open_006C" format="2">
+  <advance width="600"/>
+  <unicode hex="E06C"/>
+  <outline>
+    <contour>
+      <point x="380" y="0" type="line" smooth="yes"/>
+      <point x="307" y="0"/>
+      <point x="220" y="85"/>
+      <point x="220" y="155" type="qcurve" smooth="yes"/>
+      <point x="220" y="648" type="line"/>
+      <point x="30" y="648" type="line"/>
+      <point x="30" y="730" type="line"/>
+      <point x="310" y="730" type="line"/>
+      <point x="310" y="155" type="line" smooth="yes"/>
+      <point x="310" y="121"/>
+      <point x="348" y="82"/>
+      <point x="380" y="82" type="qcurve" smooth="yes"/>
+      <point x="550" y="82" type="line"/>
+      <point x="550" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

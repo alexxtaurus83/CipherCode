@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="open_003F" format="2">
+  <advance width="600"/>
+  <unicode hex="003F"/>
+  <unicode hex="E03F"/>
+  <outline>
+    <contour>
+      <point x="480" y="720" type="line"/>
+      <point x="120" y="720" type="line"/>
+      <point x="120" y="600" type="line"/>
+      <point x="60" y="600" type="line"/>
+      <point x="60" y="780" type="line"/>
+      <point x="540" y="780" type="line"/>
+      <point x="540" y="360" type="line"/>
+      <point x="330" y="360" type="line"/>
+      <point x="330" y="192" type="line"/>
+      <point x="270" y="192" type="line"/>
+      <point x="270" y="420" type="line"/>
+      <point x="480" y="420" type="line"/>
+    </contour>
+    <contour>
+      <point x="258" y="84" type="line"/>
+      <point x="342" y="84" type="line"/>
+      <point x="342" y="0" type="line"/>
+      <point x="258" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

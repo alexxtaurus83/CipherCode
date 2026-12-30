@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cipher_0036" format="2">
+  <advance width="600"/>
+  <unicode hex="0036"/>
+  <outline>
+    <contour>
+      <point x="480" y="758" type="line"/>
+      <point x="480" y="780" type="line"/>
+      <point x="540" y="780" type="line"/>
+      <point x="540" y="390" type="line"/>
+      <point x="480" y="390" type="line"/>
+      <point x="480" y="639" type="line"/>
+      <point x="335" y="390" type="line"/>
+      <point x="536" y="45" type="line"/>
+      <point x="484" y="15" type="line"/>
+      <point x="330" y="279" type="line"/>
+      <point x="330" y="0" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="270" y="279" type="line"/>
+      <point x="116" y="15" type="line"/>
+      <point x="64" y="45" type="line"/>
+      <point x="265" y="390" type="line"/>
+      <point x="64" y="735" type="line"/>
+      <point x="116" y="765" type="line"/>
+      <point x="270" y="501" type="line"/>
+      <point x="270" y="780" type="line"/>
+      <point x="330" y="780" type="line"/>
+      <point x="330" y="501" type="line"/>
+    </contour>
+  </outline>
+</glyph>

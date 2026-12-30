@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="cipher_041E" format="2">
+  <advance width="600"/>
+  <unicode hex="041E"/>
+  <unicode hex="043E"/>
+  <outline>
+    <contour>
+      <point x="540" y="420" type="line"/>
+      <point x="540" y="360" type="line"/>
+      <point x="352" y="360" type="line"/>
+      <point x="536" y="45" type="line"/>
+      <point x="484" y="15" type="line"/>
+      <point x="330" y="279" type="line"/>
+      <point x="330" y="0" type="line"/>
+      <point x="270" y="0" type="line"/>
+      <point x="270" y="279" type="line"/>
+      <point x="116" y="15" type="line"/>
+      <point x="64" y="45" type="line"/>
+      <point x="248" y="360" type="line"/>
+      <point x="60" y="360" type="line"/>
+      <point x="60" y="420" type="line"/>
+      <point x="248" y="420" type="line"/>
+      <point x="64" y="735" type="line"/>
+      <point x="116" y="765" type="line"/>
+      <point x="270" y="501" type="line"/>
+      <point x="270" y="780" type="line"/>
+      <point x="330" y="780" type="line"/>
+      <point x="330" y="501" type="line"/>
+      <point x="484" y="765" type="line"/>
+      <point x="536" y="735" type="line"/>
+      <point x="352" y="420" type="line"/>
+    </contour>
+  </outline>
+</glyph>

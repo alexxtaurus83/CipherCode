@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="open_0044" format="2">
+  <advance width="600"/>
+  <unicode hex="E044"/>
+  <unicode hex="E064"/>
+  <outline>
+    <contour>
+      <point x="120" y="758" type="line"/>
+      <point x="326" y="405" type="line"/>
+      <point x="335" y="390" type="line"/>
+      <point x="326" y="375" type="line"/>
+      <point x="300" y="330" type="line"/>
+      <point x="120" y="22" type="line"/>
+      <point x="120" y="0" type="line"/>
+      <point x="60" y="0" type="line"/>
+      <point x="60" y="780" type="line"/>
+      <point x="120" y="780" type="line"/>
+    </contour>
+    <contour>
+      <point x="120" y="141" type="line"/>
+      <point x="265" y="390" type="line"/>
+      <point x="120" y="639" type="line"/>
+    </contour>
+  </outline>
+</glyph>

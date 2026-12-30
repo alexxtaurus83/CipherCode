@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="open_003E" format="2">
+  <advance width="600"/>
+  <unicode hex="E03E"/>
+  <outline>
+    <contour>
+      <point x="85" y="65" type="line"/>
+      <point x="85" y="152" type="line"/>
+      <point x="395" y="304" type="line" smooth="yes"/>
+      <point x="414" y="313"/>
+      <point x="447" y="326"/>
+      <point x="455" y="328" type="qcurve"/>
+      <point x="446" y="330"/>
+      <point x="412" y="344"/>
+      <point x="395" y="352" type="qcurve" smooth="yes"/>
+      <point x="85" y="505" type="line"/>
+      <point x="85" y="595" type="line"/>
+      <point x="515" y="380" type="line"/>
+      <point x="515" y="280" type="line"/>
+    </contour>
+  </outline>
+</glyph>
